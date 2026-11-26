@@ -18,8 +18,8 @@
     "visible_poses": 536,
     "samples_in_each_version": 728960,
     "over_threshold_before": 46745,
-    "over_threshold_after": 1760,
-    "reduction_percent": 96.23
+    "over_threshold_after": 1751,
+    "reduction_percent": 96.25
   },
   "method": "修前与修后使用同一具角色、同一份装备网格、相同动作时间。以变形后手指、手掌、上臂和前臂顶点检测装备内部深度。每个可见姿势取 1360 个点，包含裸露指尖、手套和衣袖。这是离散采样，计数单位为采样点。区域名按主要骨骼权重归属。",
   "body_mesh": {
@@ -215,16 +215,16 @@
             35.95
           ],
           "wrist_peak_degrees_after_left_right": [
-            9.43,
-            38.65
+            10.07,
+            38.12
           ],
           "over_6mm_before_after": [
             341,
-            13
+            10
           ],
-          "peak_after_mm": 17.09,
-          "peak_region": "RightUpperArm",
-          "peak_phase": "0"
+          "peak_after_mm": 7.18,
+          "peak_region": "RightMiddle",
+          "peak_phase": "0.995"
         },
         "RifleRun": {
           "name": "持枪跑步",
@@ -233,16 +233,16 @@
             40.16
           ],
           "wrist_peak_degrees_after_left_right": [
-            40.47,
-            41.82
+            41.03,
+            36.02
           ],
           "over_6mm_before_after": [
             370,
-            22
+            16
           ],
-          "peak_after_mm": 11.58,
-          "peak_region": "RightUpperArm",
-          "peak_phase": "0.75"
+          "peak_after_mm": 8.59,
+          "peak_region": "RightIndex",
+          "peak_phase": "0.995"
         },
         "RifleAimingIdle": {
           "name": "步枪瞄准",
@@ -301,7 +301,7 @@
       },
       "over_6mm_before_after": [
         2163,
-        170
+        161
       ]
     },
     "type56_1": {

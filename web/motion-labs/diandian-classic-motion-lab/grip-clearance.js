@@ -287,7 +287,8 @@ export const bodyClearance = {
   },
   qbz95: {
     "Reloading": {"Left": [-16,0,25],"RightElbow": 10},
-    "RifleRun": {"RightElbow": 4},
+    "RifleRun": {"RightElbow": 4,"rig": [-16,-10,-16]},
+    "RifleWalk": {"rig": [-8,10,0]},
   },
   type56_1: {
     "Reloading": {"Left": [-16,0,10]},
