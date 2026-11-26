@@ -2,11 +2,11 @@ import * as THREE from 'three';
 import {fixedGunMotions, fixedGunMotionNames, installFixedGunMotions} from './fixed-machine-gun.js?v=natural-weapons-v6';
 import { uploadedMotions, uploadedMotionNames, measureUploadedMotions, createMotionContext } from './uploaded-motion.js?v=natural-weapons-v6';
 import { selectableMotions } from './motion-catalog.js?v=pf89-r40';
-import { installRocketMotions, rocketMotions, rocketLabels } from './rocket-motion.js?v=pf89-r40';
+import { installRocketMotions, rocketMotions, rocketLabels } from './rocket-motion.js?v=diandian-hand-review-1';
 import { installType97Motions } from './type97-motion.js?v=grip-r31';
 import { GLTFLoader } from './vendor/GLTFLoader.js';
 import { OrbitControls } from './vendor/OrbitControls.js';
-import { WeaponAttachment } from './weapon-attachment.js?v=natural-weapons-v6';
+import { WeaponAttachment } from './weapon-attachment.js?v=diandian-hand-review-1';
 
 const $ = (selector) => document.querySelector(selector);
 const motionLabels = {};

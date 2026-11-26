@@ -54,7 +54,7 @@ export function installRocketMotions(model) {
 // A deterministic preview-only release: it can be sought directly and resets
 // when switching weapons/actions. It is not original game event timing.
 export function rocketSupportWeight(motion,time) {
-  if (motion==='RocketDiscard') return 1-THREE.MathUtils.smoothstep(time,0,.10);
+  if (motion==='RocketDiscard') return 1-THREE.MathUtils.smoothstep(time,0,.24);
   if (motion==='RocketDraw') return THREE.MathUtils.smoothstep(time,.30,.55);
   if (motion.startsWith('RocketRaise')) return 1;
   return 1;

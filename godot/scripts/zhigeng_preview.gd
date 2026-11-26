@@ -19,6 +19,8 @@ var animation: AnimationPlayer
 var motion_names: PackedStringArray
 var ponytail
 var weapon_attachment
+var reviewed
+var action_buttons := {}
 var weapon_choice: OptionButton
 var camera: Camera3D
 var controls_panel: PanelContainer
@@ -56,11 +58,19 @@ func _ready() -> void:
 	animation.play("RifleIdle")
 	animation.advance(0)
 	skeleton.modifier_callback_mode_process = Skeleton3D.MODIFIER_CALLBACK_MODE_PROCESS_PHYSICS
-	weapon_attachment = WEAPON_ATTACHMENT.new()
-	skeleton.add_child(weapon_attachment)
-	weapon_attachment.configure(skeleton, self, character_id)
+	if character_id == "diandian":
+		reviewed = preload("res://godot/scripts/diandian_equipped_preview.gd").new()
+		reviewed.configure(skeleton, animation)
+		weapon_attachment = reviewed
+		for action in reviewed.labels:
+			if not action in motion_names:
+				motion_names.append(action)
+	else:
+		weapon_attachment = WEAPON_ATTACHMENT.new()
+		skeleton.add_child(weapon_attachment)
+		weapon_attachment.configure(skeleton, self, character_id)
 	weapon_attachment.select_weapon("hanyang88")
-	animation.play("RifleIdle", 0.0)
+	animation.play(reviewed.clip_for("RifleIdle") if reviewed else "RifleIdle", 0.0)
 	animation.advance(0)
 	if character_id == "zhigeng":
 		ponytail = PONYTAIL.new()
@@ -71,7 +81,7 @@ func _ready() -> void:
 
 func play_motion(name: String) -> void:
 	weapon_attachment.set_motion(name)
-	scene_props.set_motion(name)
+	scene_props.set_motion("" if reviewed and name in ["QJZ89Idle", "QJZ89Aim"] else name)
 	if SCENE_PROPS.TANK_LABELS.has(name):
 		if character_view.is_empty():
 			character_view = [yaw, pitch]
@@ -86,13 +96,16 @@ func play_motion(name: String) -> void:
 		yaw = character_view[0]
 		pitch = character_view[1]
 		character_view.clear()
-	animation.play(name, 0.0 if uploaded_motions.has(name) else 0.18)
+	var clip_name: String = reviewed.clip_for(name) if reviewed else name
+	if not animation.has_animation(clip_name):
+		return
+	animation.play(clip_name, 0.0 if reviewed or uploaded_motions.has(name) else 0.18)
 	animation.advance(0)
 	if name in ["QJZ89Idle", "QJZ89Aim"]:
 		camera_focus = Vector3(0, 0.95, 0.5)
 		camera_distance = 4.8
 		update_camera()
-	elif uploaded_motions.has(name):
+	elif uploaded_motions.has(name) and not (reviewed and reviewed.has_action(name)):
 		frame_uploaded_motion(name)
 	else:
 		camera_focus = Vector3(0, 0.95, 0)
@@ -174,15 +187,18 @@ func build_controls() -> void:
 		weapon_choice.add_item(item.display_name)
 		weapon_choice.set_item_metadata(weapon_choice.item_count - 1, id)
 	for item in [["QJZ89 固定机枪", "qjz89"], ["59D 无人坦克", "type59d"]]:
+		if reviewed and item[1] == "qjz89":
+			continue
 		weapon_choice.add_item(item[0])
 		weapon_choice.set_item_metadata(weapon_choice.item_count - 1, item[1])
 	weapon_choice.item_selected.connect(func(index: int):
 		var id: String = weapon_choice.get_item_metadata(index)
-		if id in ["qjz89", "type59d"]:
+		if id == "type59d" or (id == "qjz89" and not reviewed):
 			play_motion("QJZ89Idle" if id == "qjz89" else "TankIdle")
 			return
 		var next_motion: String = weapon_attachment.select_weapon(id)
-		play_motion(next_motion)
+		if not next_motion.is_empty():
+			play_motion(next_motion)
 	)
 	weapon_row.add_child(weapon_choice)
 	sync_weapon_choice()
@@ -206,11 +222,13 @@ func build_controls() -> void:
 		button.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		button.pressed.connect(play_motion.bind(name))
 		motion_grid.add_child(button)
+		action_buttons[name] = button
 	for name in SCENE_PROPS.TANK_LABELS:
 		var button := Button.new()
 		button.text = SCENE_PROPS.TANK_LABELS[name]
 		button.pressed.connect(play_motion.bind(name))
 		motion_grid.add_child(button)
+	sync_weapon_choice()
 	var options := HBoxContainer.new()
 	layout.add_child(options)
 	if ponytail:
@@ -230,6 +248,13 @@ func build_controls() -> void:
 func sync_weapon_choice() -> void:
 	if not weapon_choice:
 		return
+	if reviewed:
+		var actions: Dictionary = reviewed.config.weapons[reviewed.selected_weapon].actions
+		for action in action_buttons:
+			if reviewed.labels.has(action):
+				action_buttons[action].visible = actions.has(action)
+				if actions.has(action):
+					action_buttons[action].text = actions[action].label
 	if scene_props.gun.visible:
 		weapon_choice.select(weapon_choice.item_count - 2)
 		return

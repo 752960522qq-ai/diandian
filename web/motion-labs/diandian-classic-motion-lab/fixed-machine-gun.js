@@ -40,6 +40,7 @@ export function applyFixedGunPose(attachment,motion,time) {
     attachment.state[lower+'TargetWorld']=contact.toArray();
   }
   attachment.state.supportTargetWorld=attachment.state.leftTargetWorld;
+  attachment.state.rightSurfaceTargetWorld=attachment.state.rightTargetWorld;
   attachment.state.shoulderTargetWorld=pocket.toArray();
   attachment.state.shoulderContactWorld=gun.localToWorld(vector(data.butt_contact)).toArray();
   attachment.state.shoulderContactErrorM=vector(attachment.state.shoulderContactWorld).distanceTo(pocket);

@@ -1,0 +1,1874 @@
+{
+  "character": "点点（经典形象）",
+  "baseline_commit": "f8ec7ad8b9ac0e90770cb29c03c8ceebf5ea98a5",
+  "baseline_patch": "assets/animations/character_updates_20261112_v1/source/点点_独立修改包_20261112_v1.zip",
+  "coverage": {
+    "selectable_equipment": 14,
+    "selectable_equipment_action_pairs": 93,
+    "additional_authoring_clips": 3,
+    "additional_m870_pitch_cases": 12,
+    "kinematics": {
+      "tracks": 108,
+      "pose_evaluations": 13618,
+      "frequency_hz": 60
+    }
+  },
+  "geometry": {
+    "threshold_mm": 6,
+    "visible_poses": 536,
+    "samples_in_each_version": 728960,
+    "over_threshold_before": 46745,
+    "over_threshold_after": 1760,
+    "reduction_percent": 96.23
+  },
+  "method": "修前与修后使用同一具角色、同一份装备网格、相同动作时间。以变形后手指、手掌、上臂和前臂顶点检测装备内部深度。每个可见姿势取 1360 个点，包含裸露指尖、手套和衣袖。这是离散采样，计数单位为采样点。区域名按主要骨骼权重归属。",
+  "body_mesh": {
+    "same_pose_count": 101,
+    "intersecting_triangle_pairs_before_after": {
+      "adjacent_digits": [
+        27837,
+        12170
+      ],
+      "between_hands": [
+        7465,
+        2084
+      ],
+      "arms_or_hands_with_torso": [
+        2373,
+        311
+      ]
+    },
+    "scope": "统计权重大于 72% 的手、手指、前臂和躯干区域之间的三角面相交对。"
+  },
+  "godot_playback": {
+    "actions": 93,
+    "error_count": 0,
+    "errors": [],
+    "poses": 372,
+    "stats": {
+      "bone_deg": [
+        0.800152659203027,
+        "m870/FiringRifle/0.03336666680872/mixamorig_LeftArm"
+      ],
+      "moving_parts_native": [
+        0.000118277501314878,
+        "m870/ShotgunPump/0.59840001296997"
+      ],
+      "prop_deg": [
+        0.185574892387711,
+        "m870/RifleIdle/6.28319984436035"
+      ],
+      "prop_scale": [
+        5.62309082852153e-07,
+        "m870/ShotgunPump/0.35566667437553"
+      ],
+      "prop_translation_native": [
+        9.06475470401347e-05,
+        "pf89/RocketDiscard/0.485"
+      ]
+    },
+    "weapons": 14
+  },
+  "weapons": {
+    "qsz92": {
+      "name": "QSZ92",
+      "actions": {
+        "PistolIdle": {
+          "name": "手枪待机",
+          "wrist_peak_degrees_before_left_right": [
+            18.29,
+            19.72
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            15.32,
+            19.03
+          ],
+          "over_6mm_before_after": [
+            55,
+            35
+          ],
+          "peak_after_mm": 9.35,
+          "peak_region": "LeftThumb",
+          "peak_phase": "0.995"
+        },
+        "PistolWalk": {
+          "name": "手枪行走",
+          "wrist_peak_degrees_before_left_right": [
+            45.14,
+            17.03
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            43.02,
+            16.53
+          ],
+          "over_6mm_before_after": [
+            50,
+            10
+          ],
+          "peak_after_mm": 7.8,
+          "peak_region": "RightPinky",
+          "peak_phase": "0.995"
+        },
+        "RifleRun": {
+          "name": "持枪跑步",
+          "wrist_peak_degrees_before_left_right": [
+            111.76,
+            14.17
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            42.78,
+            16.2
+          ],
+          "over_6mm_before_after": [
+            61,
+            9
+          ],
+          "peak_after_mm": 7.62,
+          "peak_region": "LeftPalm",
+          "peak_phase": "0.5"
+        },
+        "PistolAimingIdle": {
+          "name": "手枪瞄准",
+          "wrist_peak_degrees_before_left_right": [
+            43.82,
+            16.55
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            40.14,
+            16.22
+          ],
+          "over_6mm_before_after": [
+            180,
+            25
+          ],
+          "peak_after_mm": 14.53,
+          "peak_region": "RightIndex",
+          "peak_phase": "0.995"
+        },
+        "PistolShooting": {
+          "name": "手枪射击",
+          "wrist_peak_degrees_before_left_right": [
+            43.62,
+            14.87
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            39.74,
+            15.19
+          ],
+          "over_6mm_before_after": [
+            182,
+            25
+          ],
+          "peak_after_mm": 14.54,
+          "peak_region": "RightIndex",
+          "peak_phase": "0.25"
+        },
+        "Reloading": {
+          "name": "换弹",
+          "wrist_peak_degrees_before_left_right": [
+            47.02,
+            74.22
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            49.23,
+            74.6
+          ],
+          "over_6mm_before_after": [
+            39,
+            27
+          ],
+          "peak_after_mm": 14.02,
+          "peak_region": "RightIndex",
+          "peak_phase": "0.75"
+        }
+      },
+      "over_6mm_before_after": [
+        567,
+        131
+      ]
+    },
+    "qbz95": {
+      "name": "QBZ95",
+      "actions": {
+        "RifleIdle": {
+          "name": "步枪待机",
+          "wrist_peak_degrees_before_left_right": [
+            18.33,
+            33.32
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            17.82,
+            32.24
+          ],
+          "over_6mm_before_after": [
+            360,
+            46
+          ],
+          "peak_after_mm": 9.97,
+          "peak_region": "RightRing",
+          "peak_phase": "0.995"
+        },
+        "RifleWalk": {
+          "name": "持枪行走",
+          "wrist_peak_degrees_before_left_right": [
+            6.78,
+            35.95
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            9.43,
+            38.65
+          ],
+          "over_6mm_before_after": [
+            341,
+            13
+          ],
+          "peak_after_mm": 17.09,
+          "peak_region": "RightUpperArm",
+          "peak_phase": "0"
+        },
+        "RifleRun": {
+          "name": "持枪跑步",
+          "wrist_peak_degrees_before_left_right": [
+            40.55,
+            40.16
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            40.47,
+            41.82
+          ],
+          "over_6mm_before_after": [
+            370,
+            22
+          ],
+          "peak_after_mm": 11.58,
+          "peak_region": "RightUpperArm",
+          "peak_phase": "0.75"
+        },
+        "RifleAimingIdle": {
+          "name": "步枪瞄准",
+          "wrist_peak_degrees_before_left_right": [
+            50.38,
+            40.99
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            49.16,
+            40.71
+          ],
+          "over_6mm_before_after": [
+            480,
+            25
+          ],
+          "peak_after_mm": 12.04,
+          "peak_region": "RightMiddle",
+          "peak_phase": "0.995"
+        },
+        "FiringRifle": {
+          "name": "步枪射击",
+          "wrist_peak_degrees_before_left_right": [
+            51.28,
+            42.11
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            49.86,
+            41.49
+          ],
+          "over_6mm_before_after": [
+            480,
+            25
+          ],
+          "peak_after_mm": 12.16,
+          "peak_region": "RightMiddle",
+          "peak_phase": "0.995"
+        },
+        "Reloading": {
+          "name": "换弹",
+          "wrist_peak_degrees_before_left_right": [
+            47.02,
+            37.3
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            47.12,
+            34.49
+          ],
+          "over_6mm_before_after": [
+            132,
+            39
+          ],
+          "peak_after_mm": 13.4,
+          "peak_region": "RightPalm",
+          "peak_phase": "0.75"
+        }
+      },
+      "over_6mm_before_after": [
+        2163,
+        170
+      ]
+    },
+    "type56_1": {
+      "name": "56-1",
+      "actions": {
+        "RifleIdle": {
+          "name": "步枪待机",
+          "wrist_peak_degrees_before_left_right": [
+            15.07,
+            48.23
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            16.18,
+            45.02
+          ],
+          "over_6mm_before_after": [
+            370,
+            5
+          ],
+          "peak_after_mm": 6.71,
+          "peak_region": "RightPalm",
+          "peak_phase": "0.995"
+        },
+        "RifleWalk": {
+          "name": "持枪行走",
+          "wrist_peak_degrees_before_left_right": [
+            15.85,
+            40.73
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            18.24,
+            44.52
+          ],
+          "over_6mm_before_after": [
+            585,
+            0
+          ],
+          "peak_after_mm": 2.33,
+          "peak_region": "RightIndex",
+          "peak_phase": "0.995"
+        },
+        "RifleRun": {
+          "name": "持枪跑步",
+          "wrist_peak_degrees_before_left_right": [
+            48.76,
+            37.75
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            48.59,
+            32.02
+          ],
+          "over_6mm_before_after": [
+            415,
+            31
+          ],
+          "peak_after_mm": 9.58,
+          "peak_region": "LeftThumb",
+          "peak_phase": "0"
+        },
+        "RifleAimingIdle": {
+          "name": "步枪瞄准",
+          "wrist_peak_degrees_before_left_right": [
+            23.62,
+            25.03
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            23.07,
+            23.63
+          ],
+          "over_6mm_before_after": [
+            75,
+            0
+          ],
+          "peak_after_mm": 4.13,
+          "peak_region": "RightThumb",
+          "peak_phase": "0.75"
+        },
+        "FiringRifle": {
+          "name": "步枪射击",
+          "wrist_peak_degrees_before_left_right": [
+            23.55,
+            25.11
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            23.0,
+            21.79
+          ],
+          "over_6mm_before_after": [
+            72,
+            0
+          ],
+          "peak_after_mm": 4.04,
+          "peak_region": "RightUpperArm",
+          "peak_phase": "0.5"
+        },
+        "Reloading": {
+          "name": "换弹",
+          "wrist_peak_degrees_before_left_right": [
+            47.02,
+            37.3
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            50.55,
+            37.56
+          ],
+          "over_6mm_before_after": [
+            113,
+            19
+          ],
+          "peak_after_mm": 13.98,
+          "peak_region": "LeftForeArm",
+          "peak_phase": "0.995"
+        }
+      },
+      "over_6mm_before_after": [
+        1630,
+        55
+      ]
+    },
+    "hanyang88": {
+      "name": "汉阳造",
+      "actions": {
+        "RifleIdle": {
+          "name": "步枪待机",
+          "wrist_peak_degrees_before_left_right": [
+            22.41,
+            19.72
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            22.91,
+            23.34
+          ],
+          "over_6mm_before_after": [
+            115,
+            115
+          ],
+          "peak_after_mm": 9.59,
+          "peak_region": "RightIndex",
+          "peak_phase": "0.995"
+        },
+        "RifleWalk": {
+          "name": "持枪行走",
+          "wrist_peak_degrees_before_left_right": [
+            18.01,
+            17.57
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            23.15,
+            14.04
+          ],
+          "over_6mm_before_after": [
+            160,
+            75
+          ],
+          "peak_after_mm": 12.28,
+          "peak_region": "LeftThumb",
+          "peak_phase": "0.995"
+        },
+        "RifleRun": {
+          "name": "持枪跑步",
+          "wrist_peak_degrees_before_left_right": [
+            10.09,
+            52.89
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            10.11,
+            54.7
+          ],
+          "over_6mm_before_after": [
+            205,
+            5
+          ],
+          "peak_after_mm": 6.07,
+          "peak_region": "LeftPinky",
+          "peak_phase": "0.995"
+        },
+        "RifleAimingIdle": {
+          "name": "步枪瞄准",
+          "wrist_peak_degrees_before_left_right": [
+            35.83,
+            41.73
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            33.38,
+            43.26
+          ],
+          "over_6mm_before_after": [
+            202,
+            15
+          ],
+          "peak_after_mm": 7.48,
+          "peak_region": "RightPinky",
+          "peak_phase": "0.5"
+        },
+        "FiringRifle": {
+          "name": "步枪射击",
+          "wrist_peak_degrees_before_left_right": [
+            38.19,
+            41.66
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            37.55,
+            43.21
+          ],
+          "over_6mm_before_after": [
+            200,
+            50
+          ],
+          "peak_after_mm": 12.08,
+          "peak_region": "LeftThumb",
+          "peak_phase": "0.995"
+        },
+        "Reloading": {
+          "name": "换弹",
+          "wrist_peak_degrees_before_left_right": [
+            47.02,
+            62.87
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            48.71,
+            62.43
+          ],
+          "over_6mm_before_after": [
+            224,
+            19
+          ],
+          "peak_after_mm": 12.08,
+          "peak_region": "LeftPalm",
+          "peak_phase": "0.995"
+        }
+      },
+      "over_6mm_before_after": [
+        1106,
+        279
+      ]
+    },
+    "type54": {
+      "name": "54式",
+      "actions": {
+        "PistolIdle": {
+          "name": "手枪待机",
+          "wrist_peak_degrees_before_left_right": [
+            18.6,
+            19.72
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            20.07,
+            19.09
+          ],
+          "over_6mm_before_after": [
+            25,
+            10
+          ],
+          "peak_after_mm": 9.63,
+          "peak_region": "LeftThumb",
+          "peak_phase": "0.995"
+        },
+        "PistolWalk": {
+          "name": "手枪行走",
+          "wrist_peak_degrees_before_left_right": [
+            45.43,
+            17.03
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            45.29,
+            16.86
+          ],
+          "over_6mm_before_after": [
+            25,
+            0
+          ],
+          "peak_after_mm": 5.83,
+          "peak_region": "RightPinky",
+          "peak_phase": "0.995"
+        },
+        "RifleRun": {
+          "name": "持枪跑步",
+          "wrist_peak_degrees_before_left_right": [
+            111.76,
+            14.17
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            45.99,
+            15.37
+          ],
+          "over_6mm_before_after": [
+            35,
+            0
+          ],
+          "peak_after_mm": 4.05,
+          "peak_region": "LeftPalm",
+          "peak_phase": "0.75"
+        },
+        "PistolAimingIdle": {
+          "name": "手枪瞄准",
+          "wrist_peak_degrees_before_left_right": [
+            43.82,
+            16.55
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            39.42,
+            16.84
+          ],
+          "over_6mm_before_after": [
+            70,
+            40
+          ],
+          "peak_after_mm": 9.24,
+          "peak_region": "LeftThumb",
+          "peak_phase": "0.995"
+        },
+        "PistolShooting": {
+          "name": "手枪射击",
+          "wrist_peak_degrees_before_left_right": [
+            43.62,
+            14.87
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            39.17,
+            15.58
+          ],
+          "over_6mm_before_after": [
+            70,
+            40
+          ],
+          "peak_after_mm": 9.24,
+          "peak_region": "LeftThumb",
+          "peak_phase": "0.995"
+        },
+        "Reloading": {
+          "name": "换弹",
+          "wrist_peak_degrees_before_left_right": [
+            47.02,
+            74.22
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            51.82,
+            79.36
+          ],
+          "over_6mm_before_after": [
+            17,
+            7
+          ],
+          "peak_after_mm": 7.7,
+          "peak_region": "RightIndex",
+          "peak_phase": "0.75"
+        }
+      },
+      "over_6mm_before_after": [
+        242,
+        97
+      ]
+    },
+    "qbu85": {
+      "name": "QBU85",
+      "actions": {
+        "RifleIdle": {
+          "name": "步枪待机",
+          "wrist_peak_degrees_before_left_right": [
+            36.38,
+            29.04
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            37.43,
+            27.4
+          ],
+          "over_6mm_before_after": [
+            30,
+            5
+          ],
+          "peak_after_mm": 6.15,
+          "peak_region": "RightPalm",
+          "peak_phase": "0.995"
+        },
+        "RifleWalk": {
+          "name": "持枪行走",
+          "wrist_peak_degrees_before_left_right": [
+            13.28,
+            24.3
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            14.8,
+            25.09
+          ],
+          "over_6mm_before_after": [
+            120,
+            10
+          ],
+          "peak_after_mm": 12.07,
+          "peak_region": "RightThumb",
+          "peak_phase": "0.995"
+        },
+        "RifleRun": {
+          "name": "持枪跑步",
+          "wrist_peak_degrees_before_left_right": [
+            22.99,
+            43.92
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            22.99,
+            41.15
+          ],
+          "over_6mm_before_after": [
+            20,
+            5
+          ],
+          "peak_after_mm": 9.93,
+          "peak_region": "RightPalm",
+          "peak_phase": "0.995"
+        },
+        "RifleAimingIdle": {
+          "name": "步枪瞄准",
+          "wrist_peak_degrees_before_left_right": [
+            4.55,
+            33.87
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            3.77,
+            32.28
+          ],
+          "over_6mm_before_after": [
+            55,
+            0
+          ],
+          "peak_after_mm": 3.55,
+          "peak_region": "RightPinky",
+          "peak_phase": "0.5"
+        },
+        "FiringRifle": {
+          "name": "步枪射击",
+          "wrist_peak_degrees_before_left_right": [
+            4.58,
+            34.13
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            3.81,
+            31.96
+          ],
+          "over_6mm_before_after": [
+            54,
+            0
+          ],
+          "peak_after_mm": 1.73,
+          "peak_region": "LeftThumb",
+          "peak_phase": "0.995"
+        },
+        "Reloading": {
+          "name": "换弹",
+          "wrist_peak_degrees_before_left_right": [
+            47.02,
+            38.32
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            48.8,
+            33.96
+          ],
+          "over_6mm_before_after": [
+            151,
+            0
+          ],
+          "peak_after_mm": 1.95,
+          "peak_region": "RightForeArm",
+          "peak_phase": "0.5"
+        }
+      },
+      "over_6mm_before_after": [
+        430,
+        20
+      ]
+    },
+    "c96": {
+      "name": "C96",
+      "actions": {
+        "RifleIdle": {
+          "name": "步枪待机",
+          "wrist_peak_degrees_before_left_right": [
+            6.05,
+            12.17
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            8.37,
+            14.51
+          ],
+          "over_6mm_before_after": [
+            200,
+            5
+          ],
+          "peak_after_mm": 7.27,
+          "peak_region": "RightPalm",
+          "peak_phase": "0.995"
+        },
+        "RifleWalk": {
+          "name": "持枪行走",
+          "wrist_peak_degrees_before_left_right": [
+            12.35,
+            11.99
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            11.54,
+            15.52
+          ],
+          "over_6mm_before_after": [
+            185,
+            5
+          ],
+          "peak_after_mm": 6.81,
+          "peak_region": "RightPalm",
+          "peak_phase": "0.995"
+        },
+        "RifleRun": {
+          "name": "持枪跑步",
+          "wrist_peak_degrees_before_left_right": [
+            24.3,
+            15.31
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            20.98,
+            14.42
+          ],
+          "over_6mm_before_after": [
+            360,
+            5
+          ],
+          "peak_after_mm": 8.0,
+          "peak_region": "RightPalm",
+          "peak_phase": "0.995"
+        },
+        "RifleAimingIdle": {
+          "name": "步枪瞄准",
+          "wrist_peak_degrees_before_left_right": [
+            7.43,
+            1.08
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            11.01,
+            2.53
+          ],
+          "over_6mm_before_after": [
+            260,
+            0
+          ],
+          "peak_after_mm": 3.01,
+          "peak_region": "RightThumb",
+          "peak_phase": "0.75"
+        },
+        "FiringRifle": {
+          "name": "步枪射击",
+          "wrist_peak_degrees_before_left_right": [
+            9.04,
+            0.92
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            12.82,
+            4.38
+          ],
+          "over_6mm_before_after": [
+            309,
+            0
+          ],
+          "peak_after_mm": 2.89,
+          "peak_region": "RightThumb",
+          "peak_phase": "0.995"
+        },
+        "Reloading": {
+          "name": "换弹",
+          "wrist_peak_degrees_before_left_right": [
+            34.99,
+            44.71
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            35.89,
+            39.12
+          ],
+          "over_6mm_before_after": [
+            120,
+            12
+          ],
+          "peak_after_mm": 7.22,
+          "peak_region": "RightPalm",
+          "peak_phase": "0.5"
+        }
+      },
+      "over_6mm_before_after": [
+        1434,
+        27
+      ]
+    },
+    "qcq171": {
+      "name": "QCQ171",
+      "actions": {
+        "RifleIdle": {
+          "name": "步枪待机",
+          "wrist_peak_degrees_before_left_right": [
+            7.7,
+            44.46
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            7.97,
+            38.7
+          ],
+          "over_6mm_before_after": [
+            295,
+            0
+          ],
+          "peak_after_mm": 2.9,
+          "peak_region": "RightPinky",
+          "peak_phase": "0.995"
+        },
+        "RifleWalk": {
+          "name": "持枪行走",
+          "wrist_peak_degrees_before_left_right": [
+            8.84,
+            49.66
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            4.78,
+            51.05
+          ],
+          "over_6mm_before_after": [
+            290,
+            15
+          ],
+          "peak_after_mm": 13.98,
+          "peak_region": "RightPalm",
+          "peak_phase": "0.995"
+        },
+        "RifleRun": {
+          "name": "持枪跑步",
+          "wrist_peak_degrees_before_left_right": [
+            17.24,
+            46.45
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            17.58,
+            42.86
+          ],
+          "over_6mm_before_after": [
+            260,
+            10
+          ],
+          "peak_after_mm": 9.1,
+          "peak_region": "RightPalm",
+          "peak_phase": "0.995"
+        },
+        "RifleAimingIdle": {
+          "name": "步枪瞄准",
+          "wrist_peak_degrees_before_left_right": [
+            34.21,
+            29.21
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            33.86,
+            30.36
+          ],
+          "over_6mm_before_after": [
+            305,
+            10
+          ],
+          "peak_after_mm": 7.91,
+          "peak_region": "RightPinky",
+          "peak_phase": "0.995"
+        },
+        "FiringRifle": {
+          "name": "步枪射击",
+          "wrist_peak_degrees_before_left_right": [
+            36.66,
+            29.34
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            36.22,
+            30.51
+          ],
+          "over_6mm_before_after": [
+            305,
+            10
+          ],
+          "peak_after_mm": 7.92,
+          "peak_region": "RightPinky",
+          "peak_phase": "0.25"
+        },
+        "Reloading": {
+          "name": "换弹",
+          "wrist_peak_degrees_before_left_right": [
+            47.02,
+            38.45
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            48.4,
+            42.21
+          ],
+          "over_6mm_before_after": [
+            15,
+            10
+          ],
+          "peak_after_mm": 11.15,
+          "peak_region": "LeftThumb",
+          "peak_phase": "0.5"
+        }
+      },
+      "over_6mm_before_after": [
+        1470,
+        55
+      ]
+    },
+    "type97hawk": {
+      "name": "97式防暴枪",
+      "actions": {
+        "RifleIdle": {
+          "name": "步枪待机",
+          "wrist_peak_degrees_before_left_right": [
+            18.78,
+            44.79
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            21.61,
+            43.59
+          ],
+          "over_6mm_before_after": [
+            170,
+            0
+          ],
+          "peak_after_mm": 3.58,
+          "peak_region": "LeftThumb",
+          "peak_phase": "0.995"
+        },
+        "RifleWalk": {
+          "name": "持枪行走",
+          "wrist_peak_degrees_before_left_right": [
+            31.69,
+            37.83
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            30.65,
+            41.66
+          ],
+          "over_6mm_before_after": [
+            300,
+            15
+          ],
+          "peak_after_mm": 13.35,
+          "peak_region": "RightIndex",
+          "peak_phase": "0.995"
+        },
+        "RifleRun": {
+          "name": "持枪跑步",
+          "wrist_peak_degrees_before_left_right": [
+            40.66,
+            34.8
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            44.06,
+            33.55
+          ],
+          "over_6mm_before_after": [
+            100,
+            64
+          ],
+          "peak_after_mm": 9.77,
+          "peak_region": "LeftThumb",
+          "peak_phase": "0.995"
+        },
+        "RifleAimingIdle": {
+          "name": "步枪瞄准",
+          "wrist_peak_degrees_before_left_right": [
+            16.98,
+            6.4
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            16.88,
+            11.79
+          ],
+          "over_6mm_before_after": [
+            316,
+            35
+          ],
+          "peak_after_mm": 10.82,
+          "peak_region": "RightPalm",
+          "peak_phase": "0.995"
+        },
+        "FiringRifle": {
+          "name": "步枪射击",
+          "wrist_peak_degrees_before_left_right": [
+            23.5,
+            28.67
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            25.92,
+            27.2
+          ],
+          "over_6mm_before_after": [
+            280,
+            95
+          ],
+          "peak_after_mm": 12.26,
+          "peak_region": "LeftMiddle",
+          "peak_phase": "0.995"
+        },
+        "Reloading": {
+          "name": "换弹",
+          "wrist_peak_degrees_before_left_right": [
+            47.02,
+            44.9
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            48.84,
+            41.24
+          ],
+          "over_6mm_before_after": [
+            280,
+            0
+          ],
+          "peak_after_mm": 3.02,
+          "peak_region": "RightForeArm",
+          "peak_phase": "0.5"
+        },
+        "ShotgunPump": {
+          "name": "拉泵",
+          "wrist_peak_degrees_before_left_right": [
+            21.13,
+            34.39
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            21.59,
+            41.53
+          ],
+          "over_6mm_before_after": [
+            270,
+            99
+          ],
+          "peak_after_mm": 11.42,
+          "peak_region": "LeftMiddle",
+          "peak_phase": "0"
+        }
+      },
+      "over_6mm_before_after": [
+        1716,
+        308
+      ]
+    },
+    "pf89": {
+      "name": "PF89 火箭筒",
+      "actions": {
+        "RifleIdle": {
+          "name": "持筒待机",
+          "wrist_peak_degrees_before_left_right": [
+            21.74,
+            24.44
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            25.29,
+            19.91
+          ],
+          "over_6mm_before_after": [
+            1800,
+            0
+          ],
+          "peak_after_mm": 4.28,
+          "peak_region": "LeftPinky",
+          "peak_phase": "0.995"
+        },
+        "RifleWalk": {
+          "name": "持筒行走",
+          "wrist_peak_degrees_before_left_right": [
+            14.31,
+            10.31
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            22.84,
+            7.29
+          ],
+          "over_6mm_before_after": [
+            2104,
+            0
+          ],
+          "peak_after_mm": 4.38,
+          "peak_region": "LeftPinky",
+          "peak_phase": "0"
+        },
+        "RifleRun": {
+          "name": "持筒跑步",
+          "wrist_peak_degrees_before_left_right": [
+            16.56,
+            13.25
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            20.98,
+            8.29
+          ],
+          "over_6mm_before_after": [
+            1702,
+            0
+          ],
+          "peak_after_mm": 4.88,
+          "peak_region": "LeftPinky",
+          "peak_phase": "0.5"
+        },
+        "RifleAimingIdle": {
+          "name": "平视瞄准",
+          "wrist_peak_degrees_before_left_right": [
+            37.25,
+            29.47
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            37.05,
+            24.37
+          ],
+          "over_6mm_before_after": [
+            2080,
+            0
+          ],
+          "peak_after_mm": 2.54,
+          "peak_region": "LeftMiddle",
+          "peak_phase": "0.995"
+        },
+        "FiringRifle": {
+          "name": "平视发射",
+          "wrist_peak_degrees_before_left_right": [
+            40.61,
+            36.07
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            40.9,
+            30.67
+          ],
+          "over_6mm_before_after": [
+            2080,
+            0
+          ],
+          "peak_after_mm": 2.54,
+          "peak_region": "LeftMiddle",
+          "peak_phase": "0.995"
+        },
+        "RocketAimUp": {
+          "name": "上仰瞄准",
+          "wrist_peak_degrees_before_left_right": [
+            41.9,
+            31.51
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            41.18,
+            26.28
+          ],
+          "over_6mm_before_after": [
+            2080,
+            0
+          ],
+          "peak_after_mm": 2.54,
+          "peak_region": "LeftMiddle",
+          "peak_phase": "0.995"
+        },
+        "RocketAimDown": {
+          "name": "下俯瞄准",
+          "wrist_peak_degrees_before_left_right": [
+            34.75,
+            25.4
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            36.28,
+            20.4
+          ],
+          "over_6mm_before_after": [
+            2080,
+            0
+          ],
+          "peak_after_mm": 2.54,
+          "peak_region": "LeftMiddle",
+          "peak_phase": "0.995"
+        },
+        "RocketFireUp": {
+          "name": "上仰发射",
+          "wrist_peak_degrees_before_left_right": [
+            43.22,
+            37.12
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            44.49,
+            31.88
+          ],
+          "over_6mm_before_after": [
+            2080,
+            0
+          ],
+          "peak_after_mm": 2.54,
+          "peak_region": "LeftMiddle",
+          "peak_phase": "0.995"
+        },
+        "RocketFireDown": {
+          "name": "下俯发射",
+          "wrist_peak_degrees_before_left_right": [
+            41.45,
+            35.11
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            40.85,
+            29.63
+          ],
+          "over_6mm_before_after": [
+            2080,
+            0
+          ],
+          "peak_after_mm": 2.54,
+          "peak_region": "LeftMiddle",
+          "peak_phase": "0.995"
+        },
+        "RocketRaiseLevel": {
+          "name": "举筒至平视",
+          "wrist_peak_degrees_before_left_right": [
+            51.21,
+            29.47
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            51.96,
+            24.37
+          ],
+          "over_6mm_before_after": [
+            2048,
+            5
+          ],
+          "peak_after_mm": 9.6,
+          "peak_region": "LeftThumb",
+          "peak_phase": "0"
+        },
+        "RocketRaiseUp": {
+          "name": "举筒向上",
+          "wrist_peak_degrees_before_left_right": [
+            50.61,
+            31.51
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            50.5,
+            26.28
+          ],
+          "over_6mm_before_after": [
+            2048,
+            5
+          ],
+          "peak_after_mm": 9.6,
+          "peak_region": "LeftThumb",
+          "peak_phase": "0"
+        },
+        "RocketRaiseDown": {
+          "name": "举筒向下",
+          "wrist_peak_degrees_before_left_right": [
+            52.82,
+            25.38
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            56.32,
+            20.39
+          ],
+          "over_6mm_before_after": [
+            2048,
+            5
+          ],
+          "peak_after_mm": 9.6,
+          "peak_region": "LeftThumb",
+          "peak_phase": "0"
+        },
+        "RocketDraw": {
+          "name": "取出火箭筒",
+          "wrist_peak_degrees_before_left_right": [
+            33.04,
+            37.92
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            33.03,
+            37.92
+          ],
+          "over_6mm_before_after": [
+            807,
+            7
+          ],
+          "peak_after_mm": 8.99,
+          "peak_region": "LeftThumb",
+          "peak_phase": "0.995"
+        },
+        "RocketDiscard": {
+          "name": "丢弃火箭筒",
+          "wrist_peak_degrees_before_left_right": [
+            35.24,
+            39.59
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            36.76,
+            38.87
+          ],
+          "over_6mm_before_after": [
+            461,
+            0
+          ],
+          "peak_after_mm": 4.47,
+          "peak_region": "LeftMiddle",
+          "peak_phase": "0"
+        }
+      },
+      "over_6mm_before_after": [
+        31726,
+        46
+      ]
+    },
+    "qjz89": {
+      "name": "QJZ89 固定机枪",
+      "actions": {
+        "QJZ89Idle": {
+          "name": "机枪站立待机",
+          "wrist_peak_degrees_before_left_right": [
+            39.09,
+            18.67
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            42.9,
+            23.75
+          ],
+          "over_6mm_before_after": [
+            35,
+            5
+          ],
+          "peak_after_mm": 6.18,
+          "peak_region": "RightPalm",
+          "peak_phase": "0.995"
+        },
+        "QJZ89Aim": {
+          "name": "机枪站立瞄准",
+          "wrist_peak_degrees_before_left_right": [
+            8.0,
+            23.41
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            9.32,
+            26.8
+          ],
+          "over_6mm_before_after": [
+            35,
+            5
+          ],
+          "peak_after_mm": 6.18,
+          "peak_region": "RightPalm",
+          "peak_phase": "0.995"
+        }
+      },
+      "over_6mm_before_after": [
+        70,
+        10
+      ]
+    },
+    "qbu10": {
+      "name": "QBU-10",
+      "actions": {
+        "RifleIdle": {
+          "name": "步枪待机",
+          "wrist_peak_degrees_before_left_right": [
+            54.81,
+            25.64
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            52.56,
+            22.63
+          ],
+          "over_6mm_before_after": [
+            738,
+            115
+          ],
+          "peak_after_mm": 11.3,
+          "peak_region": "LeftPalm",
+          "peak_phase": "0.995"
+        },
+        "RifleWalk": {
+          "name": "持枪行走",
+          "wrist_peak_degrees_before_left_right": [
+            27.57,
+            23.2
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            25.97,
+            9.33
+          ],
+          "over_6mm_before_after": [
+            435,
+            43
+          ],
+          "peak_after_mm": 12.3,
+          "peak_region": "LeftPalm",
+          "peak_phase": "0.995"
+        },
+        "RifleRun": {
+          "name": "持枪跑步",
+          "wrist_peak_degrees_before_left_right": [
+            45.74,
+            41.24
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            38.27,
+            38.47
+          ],
+          "over_6mm_before_after": [
+            70,
+            0
+          ],
+          "peak_after_mm": 5.32,
+          "peak_region": "LeftPalm",
+          "peak_phase": "0.995"
+        },
+        "RifleAimingIdle": {
+          "name": "步枪瞄准",
+          "wrist_peak_degrees_before_left_right": [
+            14.1,
+            29.48
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            7.93,
+            28.26
+          ],
+          "over_6mm_before_after": [
+            145,
+            58
+          ],
+          "peak_after_mm": 10.2,
+          "peak_region": "LeftPalm",
+          "peak_phase": "0.995"
+        },
+        "FiringRifle": {
+          "name": "步枪射击",
+          "wrist_peak_degrees_before_left_right": [
+            14.3,
+            29.74
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            8.22,
+            29.19
+          ],
+          "over_6mm_before_after": [
+            145,
+            69
+          ],
+          "peak_after_mm": 10.2,
+          "peak_region": "LeftPalm",
+          "peak_phase": "0.995"
+        },
+        "Reloading": {
+          "name": "换弹",
+          "wrist_peak_degrees_before_left_right": [
+            47.02,
+            38.36
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            49.25,
+            52.19
+          ],
+          "over_6mm_before_after": [
+            156,
+            0
+          ],
+          "peak_after_mm": 5.89,
+          "peak_region": "LeftThumb",
+          "peak_phase": "0.75"
+        }
+      },
+      "over_6mm_before_after": [
+        1689,
+        285
+      ]
+    },
+    "type64": {
+      "name": "64式",
+      "actions": {
+        "PistolIdle": {
+          "name": "手枪待机",
+          "wrist_peak_degrees_before_left_right": [
+            18.6,
+            19.72
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            16.97,
+            18.8
+          ],
+          "over_6mm_before_after": [
+            0,
+            0
+          ],
+          "peak_after_mm": 3.65,
+          "peak_region": "RightIndex",
+          "peak_phase": "0.995"
+        },
+        "PistolWalk": {
+          "name": "手枪行走",
+          "wrist_peak_degrees_before_left_right": [
+            45.43,
+            17.03
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            47.56,
+            16.27
+          ],
+          "over_6mm_before_after": [
+            0,
+            0
+          ],
+          "peak_after_mm": 3.65,
+          "peak_region": "RightIndex",
+          "peak_phase": "0.995"
+        },
+        "RifleRun": {
+          "name": "持枪跑步",
+          "wrist_peak_degrees_before_left_right": [
+            111.76,
+            14.17
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            39.97,
+            13.16
+          ],
+          "over_6mm_before_after": [
+            0,
+            0
+          ],
+          "peak_after_mm": 5.46,
+          "peak_region": "RightIndex",
+          "peak_phase": "0.995"
+        },
+        "PistolAimingIdle": {
+          "name": "手枪瞄准",
+          "wrist_peak_degrees_before_left_right": [
+            43.82,
+            16.55
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            39.75,
+            16.22
+          ],
+          "over_6mm_before_after": [
+            0,
+            0
+          ],
+          "peak_after_mm": 5.63,
+          "peak_region": "RightIndex",
+          "peak_phase": "0.995"
+        },
+        "PistolShooting": {
+          "name": "手枪射击",
+          "wrist_peak_degrees_before_left_right": [
+            43.62,
+            14.87
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            39.51,
+            14.61
+          ],
+          "over_6mm_before_after": [
+            0,
+            0
+          ],
+          "peak_after_mm": 5.63,
+          "peak_region": "RightIndex",
+          "peak_phase": "0.995"
+        },
+        "Reloading": {
+          "name": "换弹",
+          "wrist_peak_degrees_before_left_right": [
+            47.02,
+            74.22
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            48.8,
+            75.23
+          ],
+          "over_6mm_before_after": [
+            0,
+            0
+          ],
+          "peak_after_mm": 5.34,
+          "peak_region": "RightIndex",
+          "peak_phase": "0.995"
+        }
+      },
+      "over_6mm_before_after": [
+        0,
+        0
+      ]
+    },
+    "m870": {
+      "name": "M870",
+      "actions": {
+        "RifleIdle": {
+          "name": "步枪待机",
+          "wrist_peak_degrees_before_left_right": [
+            26.14,
+            7.5
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            29.12,
+            28.51
+          ],
+          "over_6mm_before_after": [
+            206,
+            14
+          ],
+          "peak_after_mm": 15.6,
+          "peak_region": "RightIndex",
+          "peak_phase": "0.5"
+        },
+        "RifleWalk": {
+          "name": "持枪行走",
+          "wrist_peak_degrees_before_left_right": [
+            11.3,
+            3.33
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            22.39,
+            20.36
+          ],
+          "over_6mm_before_after": [
+            335,
+            20
+          ],
+          "peak_after_mm": 14.45,
+          "peak_region": "RightThumb",
+          "peak_phase": "0.995"
+        },
+        "RifleRun": {
+          "name": "持枪跑步",
+          "wrist_peak_degrees_before_left_right": [
+            12.39,
+            9.57
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            12.85,
+            22.57
+          ],
+          "over_6mm_before_after": [
+            105,
+            27
+          ],
+          "peak_after_mm": 15.41,
+          "peak_region": "RightForeArm",
+          "peak_phase": "0.25"
+        },
+        "RifleAimingIdle": {
+          "name": "步枪瞄准",
+          "wrist_peak_degrees_before_left_right": [
+            32.96,
+            40.8
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            30.62,
+            39.04
+          ],
+          "over_6mm_before_after": [
+            95,
+            10
+          ],
+          "peak_after_mm": 8.1,
+          "peak_region": "RightMiddle",
+          "peak_phase": "0.995"
+        },
+        "FiringRifle": {
+          "name": "步枪射击",
+          "wrist_peak_degrees_before_left_right": [
+            37.11,
+            34.49
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            35.63,
+            32.28
+          ],
+          "over_6mm_before_after": [
+            85,
+            11
+          ],
+          "peak_after_mm": 13.0,
+          "peak_region": "RightUpperArm",
+          "peak_phase": "0"
+        },
+        "Reloading": {
+          "name": "换弹",
+          "wrist_peak_degrees_before_left_right": [
+            50.82,
+            40.73
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            46.17,
+            38.17
+          ],
+          "over_6mm_before_after": [
+            175,
+            18
+          ],
+          "peak_after_mm": 13.25,
+          "peak_region": "LeftPalm",
+          "peak_phase": "0"
+        },
+        "ShotgunAimLevel": {
+          "name": "平视瞄准",
+          "wrist_peak_degrees_before_left_right": [
+            32.96,
+            40.8
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            30.62,
+            39.04
+          ],
+          "over_6mm_before_after": [
+            95,
+            10
+          ],
+          "peak_after_mm": 8.1,
+          "peak_region": "RightMiddle",
+          "peak_phase": "0.995"
+        },
+        "ShotgunAimUp": {
+          "name": "上仰瞄准",
+          "wrist_peak_degrees_before_left_right": [
+            28.05,
+            40.8
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            25.6,
+            38.79
+          ],
+          "over_6mm_before_after": [
+            95,
+            10
+          ],
+          "peak_after_mm": 8.1,
+          "peak_region": "RightMiddle",
+          "peak_phase": "0.995"
+        },
+        "ShotgunAimDown": {
+          "name": "下俯瞄准",
+          "wrist_peak_degrees_before_left_right": [
+            37.35,
+            40.8
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            35.23,
+            39.32
+          ],
+          "over_6mm_before_after": [
+            95,
+            10
+          ],
+          "peak_after_mm": 8.1,
+          "peak_region": "RightMiddle",
+          "peak_phase": "0.995"
+        },
+        "ShotgunPump": {
+          "name": "拉泵",
+          "wrist_peak_degrees_before_left_right": [
+            42.7,
+            41.26
+          ],
+          "wrist_peak_degrees_after_left_right": [
+            39.87,
+            36.67
+          ],
+          "over_6mm_before_after": [
+            98,
+            14
+          ],
+          "peak_after_mm": 8.1,
+          "peak_region": "RightMiddle",
+          "peak_phase": "0.995"
+        }
+      },
+      "over_6mm_before_after": [
+        2502,
+        277
+      ]
+    }
+  }
+}

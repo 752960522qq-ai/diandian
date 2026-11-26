@@ -1,0 +1,555 @@
+{
+  "qsz92": {
+    "display_name": "QSZ92",
+    "parts": [],
+    "actions": {
+      "PistolIdle": {
+        "label": "手枪待机",
+        "duration": 0.03333333507180214,
+        "loop": true
+      },
+      "PistolWalk": {
+        "label": "手枪行走",
+        "duration": 0.6666666865348816,
+        "loop": true
+      },
+      "RifleRun": {
+        "label": "持枪跑步",
+        "duration": 0.6666666865348816,
+        "loop": true
+      },
+      "PistolAimingIdle": {
+        "label": "手枪瞄准",
+        "duration": 1.3333333730697632,
+        "loop": true
+      },
+      "PistolShooting": {
+        "label": "手枪射击",
+        "duration": 1.1666666269302368,
+        "loop": false
+      },
+      "Reloading": {
+        "label": "换弹",
+        "duration": 3.299999952316284,
+        "loop": false
+      }
+    }
+  },
+  "qbz95": {
+    "display_name": "QBZ95",
+    "parts": [],
+    "actions": {
+      "RifleIdle": {
+        "label": "步枪待机",
+        "duration": 8.566666603088379,
+        "loop": true
+      },
+      "RifleWalk": {
+        "label": "持枪行走",
+        "duration": 1.2999999523162842,
+        "loop": true
+      },
+      "RifleRun": {
+        "label": "持枪跑步",
+        "duration": 0.6666666865348816,
+        "loop": true
+      },
+      "RifleAimingIdle": {
+        "label": "步枪瞄准",
+        "duration": 3.0999999046325684,
+        "loop": true
+      },
+      "FiringRifle": {
+        "label": "步枪射击",
+        "duration": 0.2666666805744171,
+        "loop": true
+      },
+      "Reloading": {
+        "label": "换弹",
+        "duration": 3.299999952316284,
+        "loop": false
+      }
+    }
+  },
+  "type56_1": {
+    "display_name": "56-1",
+    "parts": [],
+    "actions": {
+      "RifleIdle": {
+        "label": "步枪待机",
+        "duration": 8.566666603088379,
+        "loop": true
+      },
+      "RifleWalk": {
+        "label": "持枪行走",
+        "duration": 1.2999999523162842,
+        "loop": true
+      },
+      "RifleRun": {
+        "label": "持枪跑步",
+        "duration": 0.6666666865348816,
+        "loop": true
+      },
+      "RifleAimingIdle": {
+        "label": "步枪瞄准",
+        "duration": 3.0999999046325684,
+        "loop": true
+      },
+      "FiringRifle": {
+        "label": "步枪射击",
+        "duration": 0.2666666805744171,
+        "loop": true
+      },
+      "Reloading": {
+        "label": "换弹",
+        "duration": 3.299999952316284,
+        "loop": false
+      }
+    }
+  },
+  "hanyang88": {
+    "display_name": "汉阳造",
+    "parts": [],
+    "actions": {
+      "RifleIdle": {
+        "label": "步枪待机",
+        "duration": 7.699999809265137,
+        "loop": true
+      },
+      "RifleWalk": {
+        "label": "持枪行走",
+        "duration": 1.100000023841858,
+        "loop": true
+      },
+      "RifleRun": {
+        "label": "持枪跑步",
+        "duration": 0.6666666865348816,
+        "loop": true
+      },
+      "RifleAimingIdle": {
+        "label": "步枪瞄准",
+        "duration": 3.0999999046325684,
+        "loop": true
+      },
+      "FiringRifle": {
+        "label": "步枪射击",
+        "duration": 0.2666666805744171,
+        "loop": true
+      },
+      "Reloading": {
+        "label": "换弹",
+        "duration": 3.299999952316284,
+        "loop": false
+      }
+    }
+  },
+  "type54": {
+    "display_name": "54式",
+    "parts": [],
+    "actions": {
+      "PistolIdle": {
+        "label": "手枪待机",
+        "duration": 0.03333333507180214,
+        "loop": true
+      },
+      "PistolWalk": {
+        "label": "手枪行走",
+        "duration": 0.6666666865348816,
+        "loop": true
+      },
+      "RifleRun": {
+        "label": "持枪跑步",
+        "duration": 0.6666666865348816,
+        "loop": true
+      },
+      "PistolAimingIdle": {
+        "label": "手枪瞄准",
+        "duration": 1.3333333730697632,
+        "loop": true
+      },
+      "PistolShooting": {
+        "label": "手枪射击",
+        "duration": 1.1666666269302368,
+        "loop": false
+      },
+      "Reloading": {
+        "label": "换弹",
+        "duration": 3.299999952316284,
+        "loop": false
+      }
+    }
+  },
+  "qbu85": {
+    "display_name": "QBU85",
+    "parts": [],
+    "actions": {
+      "RifleIdle": {
+        "label": "步枪待机",
+        "duration": 8.566666603088379,
+        "loop": true
+      },
+      "RifleWalk": {
+        "label": "持枪行走",
+        "duration": 1.2999999523162842,
+        "loop": true
+      },
+      "RifleRun": {
+        "label": "持枪跑步",
+        "duration": 0.6666666865348816,
+        "loop": true
+      },
+      "RifleAimingIdle": {
+        "label": "步枪瞄准",
+        "duration": 3.0999999046325684,
+        "loop": true
+      },
+      "FiringRifle": {
+        "label": "步枪射击",
+        "duration": 0.2666666805744171,
+        "loop": true
+      },
+      "Reloading": {
+        "label": "换弹",
+        "duration": 3.299999952316284,
+        "loop": false
+      }
+    }
+  },
+  "c96": {
+    "display_name": "C96",
+    "parts": [],
+    "actions": {
+      "RifleIdle": {
+        "label": "步枪待机",
+        "duration": 8.566666603088379,
+        "loop": true
+      },
+      "RifleWalk": {
+        "label": "持枪行走",
+        "duration": 1.2999999523162842,
+        "loop": true
+      },
+      "RifleRun": {
+        "label": "持枪跑步",
+        "duration": 0.6666666865348816,
+        "loop": true
+      },
+      "RifleAimingIdle": {
+        "label": "步枪瞄准",
+        "duration": 3.0999999046325684,
+        "loop": true
+      },
+      "FiringRifle": {
+        "label": "步枪射击",
+        "duration": 0.2666666805744171,
+        "loop": true
+      },
+      "Reloading": {
+        "label": "换弹",
+        "duration": 3.299999952316284,
+        "loop": false
+      }
+    }
+  },
+  "qcq171": {
+    "display_name": "QCQ171",
+    "parts": [],
+    "actions": {
+      "RifleIdle": {
+        "label": "步枪待机",
+        "duration": 8.566666603088379,
+        "loop": true
+      },
+      "RifleWalk": {
+        "label": "持枪行走",
+        "duration": 1.2999999523162842,
+        "loop": true
+      },
+      "RifleRun": {
+        "label": "持枪跑步",
+        "duration": 0.6666666865348816,
+        "loop": true
+      },
+      "RifleAimingIdle": {
+        "label": "步枪瞄准",
+        "duration": 3.0999999046325684,
+        "loop": true
+      },
+      "FiringRifle": {
+        "label": "步枪射击",
+        "duration": 0.2666666805744171,
+        "loop": true
+      },
+      "Reloading": {
+        "label": "换弹",
+        "duration": 3.299999952316284,
+        "loop": false
+      }
+    }
+  },
+  "type97hawk": {
+    "display_name": "97式防暴枪",
+    "parts": [
+      "Type97_Pump_Group"
+    ],
+    "actions": {
+      "RifleIdle": {
+        "label": "步枪待机",
+        "duration": 8.566666603088379,
+        "loop": true
+      },
+      "RifleWalk": {
+        "label": "持枪行走",
+        "duration": 1.2999999523162842,
+        "loop": true
+      },
+      "RifleRun": {
+        "label": "持枪跑步",
+        "duration": 0.6666666865348816,
+        "loop": true
+      },
+      "RifleAimingIdle": {
+        "label": "步枪瞄准",
+        "duration": 3.0999999046325684,
+        "loop": true
+      },
+      "FiringRifle": {
+        "label": "步枪射击",
+        "duration": 0.23333333432674408,
+        "loop": false
+      },
+      "Reloading": {
+        "label": "换弹",
+        "duration": 3.299999952316284,
+        "loop": false
+      },
+      "ShotgunPump": {
+        "label": "拉泵",
+        "duration": 0.7333333492279053,
+        "loop": false
+      }
+    }
+  },
+  "pf89": {
+    "display_name": "PF89 火箭筒",
+    "parts": [],
+    "actions": {
+      "RifleIdle": {
+        "label": "持筒待机",
+        "duration": 8.566666603088379,
+        "loop": true
+      },
+      "RifleWalk": {
+        "label": "持筒行走",
+        "duration": 1.2999999523162842,
+        "loop": true
+      },
+      "RifleRun": {
+        "label": "持筒跑步",
+        "duration": 0.6666666865348816,
+        "loop": true
+      },
+      "RifleAimingIdle": {
+        "label": "平视瞄准",
+        "duration": 3.0999999046325684,
+        "loop": true
+      },
+      "FiringRifle": {
+        "label": "平视发射",
+        "duration": 1.600000023841858,
+        "loop": false
+      },
+      "RocketAimUp": {
+        "label": "上仰瞄准",
+        "duration": 3.0999999046325684,
+        "loop": true
+      },
+      "RocketAimDown": {
+        "label": "下俯瞄准",
+        "duration": 3.0999999046325684,
+        "loop": true
+      },
+      "RocketFireUp": {
+        "label": "上仰发射",
+        "duration": 1.5666667222976685,
+        "loop": false
+      },
+      "RocketFireDown": {
+        "label": "下俯发射",
+        "duration": 1.600000023841858,
+        "loop": false
+      },
+      "RocketRaiseLevel": {
+        "label": "举筒至平视",
+        "duration": 1.3666666746139526,
+        "loop": false
+      },
+      "RocketRaiseUp": {
+        "label": "举筒向上",
+        "duration": 1.3666666746139526,
+        "loop": false
+      },
+      "RocketRaiseDown": {
+        "label": "举筒向下",
+        "duration": 1.3666666746139526,
+        "loop": false
+      },
+      "RocketDraw": {
+        "label": "取出火箭筒",
+        "duration": 0.5666666626930237,
+        "loop": false
+      },
+      "RocketDiscard": {
+        "label": "丢弃火箭筒",
+        "duration": 1,
+        "loop": false
+      }
+    }
+  },
+  "qjz89": {
+    "display_name": "QJZ89 固定机枪",
+    "parts": [],
+    "actions": {
+      "QJZ89Idle": {
+        "label": "机枪站立待机",
+        "duration": 8.566666603088379,
+        "loop": true
+      },
+      "QJZ89Aim": {
+        "label": "机枪站立瞄准",
+        "duration": 3.0999999046325684,
+        "loop": true
+      }
+    }
+  },
+  "qbu10": {
+    "display_name": "QBU-10",
+    "parts": [],
+    "actions": {
+      "RifleIdle": {
+        "label": "步枪待机",
+        "duration": 8.566666603088379,
+        "loop": true
+      },
+      "RifleWalk": {
+        "label": "持枪行走",
+        "duration": 1.2999999523162842,
+        "loop": true
+      },
+      "RifleRun": {
+        "label": "持枪跑步",
+        "duration": 0.6666666865348816,
+        "loop": true
+      },
+      "RifleAimingIdle": {
+        "label": "步枪瞄准",
+        "duration": 3.0999999046325684,
+        "loop": true
+      },
+      "FiringRifle": {
+        "label": "步枪射击",
+        "duration": 0.2666666805744171,
+        "loop": true
+      },
+      "Reloading": {
+        "label": "换弹",
+        "duration": 3.299999952316284,
+        "loop": false
+      }
+    }
+  },
+  "type64": {
+    "display_name": "64式",
+    "parts": [],
+    "actions": {
+      "PistolIdle": {
+        "label": "手枪待机",
+        "duration": 0.03333333507180214,
+        "loop": true
+      },
+      "PistolWalk": {
+        "label": "手枪行走",
+        "duration": 0.6666666865348816,
+        "loop": true
+      },
+      "RifleRun": {
+        "label": "持枪跑步",
+        "duration": 0.6666666865348816,
+        "loop": true
+      },
+      "PistolAimingIdle": {
+        "label": "手枪瞄准",
+        "duration": 1.3333333730697632,
+        "loop": true
+      },
+      "PistolShooting": {
+        "label": "手枪射击",
+        "duration": 1.1666666269302368,
+        "loop": false
+      },
+      "Reloading": {
+        "label": "换弹",
+        "duration": 3.299999952316284,
+        "loop": false
+      }
+    }
+  },
+  "m870": {
+    "display_name": "M870",
+    "parts": [
+      "Pump_visual"
+    ],
+    "actions": {
+      "RifleIdle": {
+        "label": "步枪待机",
+        "duration": 7.699999809265137,
+        "loop": true
+      },
+      "RifleWalk": {
+        "label": "持枪行走",
+        "duration": 1.100000023841858,
+        "loop": true
+      },
+      "RifleRun": {
+        "label": "持枪跑步",
+        "duration": 0.6666666865348816,
+        "loop": true
+      },
+      "RifleAimingIdle": {
+        "label": "步枪瞄准",
+        "duration": 0.5333333611488342,
+        "loop": true
+      },
+      "FiringRifle": {
+        "label": "步枪射击",
+        "duration": 0.23333333432674408,
+        "loop": false
+      },
+      "Reloading": {
+        "label": "换弹",
+        "duration": 1.9666666984558105,
+        "loop": false
+      },
+      "ShotgunAimLevel": {
+        "label": "平视瞄准",
+        "duration": 0.5333333611488342,
+        "loop": true
+      },
+      "ShotgunAimUp": {
+        "label": "上仰瞄准",
+        "duration": 0.5333333611488342,
+        "loop": true
+      },
+      "ShotgunAimDown": {
+        "label": "下俯瞄准",
+        "duration": 0.03333333507180214,
+        "loop": true
+      },
+      "ShotgunPump": {
+        "label": "拉泵",
+        "duration": 0.7333333492279053,
+        "loop": false
+      }
+    }
+  }
+}

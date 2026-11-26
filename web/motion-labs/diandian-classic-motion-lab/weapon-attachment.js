@@ -1,6 +1,9 @@
 import * as THREE from 'three';
+import { HandPose } from './hand-pose.js';
+import { applyDiandianPf89Carry } from './pf89-carry-retouch.js?v=diandian-pf89-stage1';
+import { applyDiandianM870Idle } from './m870-idle-retouch.js?v=nov11-five-reviewed-v2';
 import { fixedGunMotionNames, applyFixedGunPose } from './fixed-machine-gun.js?v=natural-weapons-v6';
-import { rocketMotions, rocketSupportWeight, rocketCarryWeight, applyRocketPosePath, fitRocketCarryReach } from './rocket-motion.js?v=pf89-r40';
+import { rocketMotions, rocketSupportWeight, rocketCarryWeight, applyRocketPosePath, fitRocketCarryReach } from './rocket-motion.js?v=diandian-hand-review-1';
 import { ChestSkinningRelief } from './chest-skinning.js?v=grip-r31';
 import { refineC96Rotation } from './c96-dynamics.js?v=clothing-r23';
 import { prepareC96ReloadPose, applyC96ReloadSupport } from './c96-reload.js?v=clothing-r23';
@@ -47,6 +50,7 @@ export class WeaponAttachment {
       return [bone, bone.scale.clone()];
     }));
     this.appliedHandScale = 1;
+    this.handPose = new HandPose(this);
     for (const id of Object.keys(config.weapons)) {
       const root = new THREE.Group();
       root.name = 'Equipped_' + id;
@@ -309,10 +313,18 @@ export class WeaponAttachment {
     }
     this.blendFromSource(bones.slice(0, 3), weight);
     bones[0].updateMatrixWorld(true);
+    this.state.triggerTargetWorld = target.toArray();
     this.state.triggerContactErrorM = bones[3].getWorldPosition(new THREE.Vector3()).distanceTo(target);
   }
 
   update(motion, time = 0, animation = {}) {
+    this.applyMountedPose(motion, time, animation);
+    applyDiandianPf89Carry(this, motion);
+    applyDiandianM870Idle(this, motion, time);
+    this.handPose.update(motion, time, animation);
+  }
+
+  applyMountedPose(motion, time, animation) {
     for (const part of [...this.pumpParts, ...this.type97PumpParts]) part.object.position.copy(part.rest);
     const handScale = this.applyHandScale();
     this.motion = motion;
@@ -422,7 +434,9 @@ export class WeaponAttachment {
       this.state.rightSurfaceTargetWorld = contact.toArray();
       if (this.state.shoulderTargetWorld) this.state.shoulderContactErrorM = gun.localToWorld(vector(data.butt_contact)).distanceTo(vector(this.state.shoulderTargetWorld));
     } else {
-      this.state.rightContactErrorM = gun.localToWorld(vector(mount.right_grip || data.right_grip)).distanceTo(rightPalm);
+      const target = gun.localToWorld(vector(mount.right_grip || data.right_grip));
+      this.state.rightSurfaceTargetWorld = target.toArray();
+      this.state.rightContactErrorM = target.distanceTo(rightPalm);
       this.state.rightPalmWorld = rightPalm.toArray();
     }
     this.fitRightFingers(mount, gunRotation);
